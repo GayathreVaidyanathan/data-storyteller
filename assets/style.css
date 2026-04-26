@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap');
+
+/* ── Base ──────────────────────────────────────────────────────────────────── */
+html,
+body,
+[class*="css"] {
+    font-family: 'DM Sans', sans-serif;
+}
+
+.stApp {
+    background: #0d0d0f;
+    color: #e8e4dc;
+}
+
+/* ── Sidebar ───────────────────────────────────────────────────────────────── */
+section[data-testid="stSidebar"] {
+    background: #131316;
+    border-right: 1px solid #2a2a30;
+}
+
+/* ── Hero ──────────────────────────────────────────────────────────────────── */
+.hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.8rem;
+    font-weight: 900;
+    letter-spacing: -2px;
+    line-height: 1.05;
+    background: linear-gradient(135deg, #f5c842 0%, #f09a28 50%, #e8704a 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.2rem;
+}
+
+.hero-sub {
+    font-size: 1.05rem;
+    font-weight: 300;
+    color: #888;
+    letter-spacing: 0.04em;
+    margin-bottom: 2.5rem;
+}
+
+/* ── Stat cards ────────────────────────────────────────────────────────────── */
+.stat-card {
+    background: #18181c;
+    border: 1px solid #2a2a30;
+    border-radius: 12px;
+    padding: 1.2rem 1.5rem;
+    text-align: center;
+    transition: border-color 0.2s;
+}
+
+.stat-card:hover {
+    border-color: #f5c842;
+}
+
+.stat-label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #666;
+    margin-bottom: 0.4rem;
+}
+
+.stat-value {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #f5c842;
+}
+
+/* ── Section headers ───────────────────────────────────────────────────────── */
+.section-header {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #e8e4dc;
+    border-left: 3px solid #f5c842;
+    padding-left: 0.8rem;
+    margin: 2rem 0 1rem 0;
+}
+
+/* ── Narrative box ─────────────────────────────────────────────────────────── */
+.narrative-box {
+    background: linear-gradient(135deg, #18181c 0%, #1c1a14 100%);
+    border: 1px solid #3a3520;
+    border-left: 4px solid #f5c842;
+    border-radius: 12px;
+    padding: 1.8rem 2rem;
+    font-size: 1.0rem;
+    line-height: 1.85;
+    color: #ccc8be;
+    white-space: pre-line;
+}
+
+/* ── Insight pills ─────────────────────────────────────────────────────────── */
+.insight-pill {
+    display: inline-block;
+    background: #1e1c14;
+    border: 1px solid #3a3520;
+    border-radius: 20px;
+    padding: 0.3rem 0.9rem;
+    font-size: 0.82rem;
+    color: #f5c842;
+    margin: 0.2rem;
+}
+
+/* ── Upload area ───────────────────────────────────────────────────────────── */
+[data-testid="stFileUploader"] {
+    border: 2px dashed #2a2a30 !important;
+    border-radius: 12px !important;
+    background: #18181c !important;
+}
+
+/* ── Tabs ──────────────────────────────────────────────────────────────────── */
+.stTabs [data-baseweb="tab-list"] {
+    background: #18181c;
+    border-radius: 8px;
+    gap: 4px;
+    padding: 4px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 6px;
+    color: #888;
+    font-size: 0.88rem;
+}
+
+.stTabs [aria-selected="true"] {
+    background: #f5c842 !important;
+    color: #0d0d0f !important;
+    font-weight: 600;
+}
+
+/* ── Divider ───────────────────────────────────────────────────────────────── */
+hr {
+    border-color: #2a2a30;
+}
+
+/* ── Scrollbar ─────────────────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #131316;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #2a2a30;
+    border-radius: 3px;
+}
